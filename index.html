@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echelon — AI Automation Infrastructure for Production Teams</title>
+<meta name="description" content="Echelon is the AI-driven automation platform that plans, executes and audits multi-step agent workflows in production — with usage-based pricing in INR, USD and EUR.">
+<meta name="keywords" content="AI automation, agent infrastructure, workflow automation, AI platform, autonomous agents">
+<link rel="canonical" href="https://echelon.ai/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Echelon — AI Automation Infrastructure for Production Teams">
+<meta property="og:description" content="Plan, execute and audit multi-step AI agent workflows in production. Transparent, matrix-based pricing in INR, USD and EUR.">
+<meta property="og:url" content="https://echelon.ai/">
+<meta property="og:site_name" content="Echelon">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Echelon — AI Automation Infrastructure">
+<meta name="twitter:description" content="The AI automation platform built for production-grade autonomous workflows.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Echelon",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "description": "AI-driven automation platform for building and running autonomous agent workflows in production.",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "USD",
+    "lowPrice": "29",
+    "highPrice": "299"
+  }
+}
+</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site">
+  <a href="#top" class="brand"><span class="mark">E</span>echelon</a>
+  <nav class="primary" id="primaryNav" aria-label="Primary">
+    <a href="#features">Platform</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#proof">Customers</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div style="display:flex;align-items:center;gap:14px;">
+    <a href="#pricing" class="nav-cta">Start free</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <svg class="icon" viewBox="0 0 24 24" stroke="currentColor"><path d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-reveal="1" style="justify-content:center;">Rank 1 in agent uptime, Q2 2026</p>
+      <h1 data-reveal="2">Automation that earns<br>its <span class="accent">rank</span>, not its hype.</h1>
+      <p class="lead" data-reveal="3" style="margin-left:auto;margin-right:auto;">Echelon plans, runs and audits multi-step AI agent workflows in production — so your team ships automation it can actually trust.</p>
+      <div class="hero-ctas" data-reveal="4">
+        <a href="#pricing" class="btn btn-primary">Start building free
+          <svg class="icon" viewBox="0 0 24 24" stroke="var(--noir)"><path d="m8.25 4.5 7.5 7.5-7.5 7.5"/></svg>
+        </a>
+        <a href="#features" class="btn btn-ghost">See the platform</a>
+      </div>
+      <div class="logos" data-reveal="4">
+        <span>AETNA</span><span>CIGNA</span><span>ANTHRA HEALTH</span><span>VESTRA</span><span>NORTHWIND</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES — Feature 2: Bento <-> Accordion with context lock -->
+  <section id="features" aria-labelledby="features-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The platform</p>
+        <h2 id="features-heading">Six primitives. One execution layer.</h2>
+        <p>Every Echelon workflow is built from the same small set of production-grade primitives — composable on desktop, just as legible on a phone.</p>
+      </div>
+
+      <div class="bento" id="bentoGrid" role="list"></div>
+      <div class="accordion" id="accordionList" role="list"></div>
+    </div>
+  </section>
+
+  <!-- PRICING — Feature 1: matrix-driven multi-currency engine -->
+  <section id="pricing" aria-labelledby="pricing-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Pricing</p>
+        <h2 id="pricing-heading">One matrix, every market.</h2>
+        <p>Switch billing cycle or currency — the figures below update instantly from a single pricing matrix, nothing else on the page moves.</p>
+      </div>
+
+      <div class="pricing-controls">
+        <div class="billing-toggle" id="billingToggle" data-cycle="monthly">
+          <span class="billing-pill" aria-hidden="true"></span>
+          <button type="button" data-cycle="monthly" class="is-active">Monthly</button>
+          <button type="button" data-cycle="annual">.  Annual <span class="discount-tag">−20%</span></button>
+        </div>
+        <label class="currency-select">
+          <span class="sr-only" style="position:absolute;left:-9999px;">Currency</span>
+          <select id="currencySelect" aria-label="Currency">
+            <option value="USD">USD — US Dollar</option>
+            <option value="EUR">EUR — Euro</option>
+            <option value="INR">INR — Indian Rupee</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="pricing-grid" id="pricingGrid" role="list"></div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section id="proof" aria-labelledby="proof-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Trusted in production</p>
+        <h2 id="proof-heading">Teams that run on Echelon.</h2>
+      </div>
+      <div class="testimonials">
+        <article class="t-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>We replaced four brittle cron jobs with one Echelon workflow. Deploys that used to take a week now take an afternoon.</p>
+          <div class="who">Maya R. — Head of Platform, Vestra</div>
+        </article>
+        <article class="t-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>The audit trail alone justified the switch. Every agent decision is traceable, which our compliance team genuinely loves.</p>
+          <div class="who">Daniel O. — Eng Lead, Northwind</div>
+        </article>
+        <article class="t-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>Scale tier paid for itself in the first month just from the manual hours it removed from our ops team.</p>
+          <div class="who">Priya S. — COO, Anthra Health</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Common questions</p>
+        <h2 id="faq-heading">Before you ask support.</h2>
+      </div>
+      <div class="accordion" style="display:flex;">
+        <div class="accordion-item">
+          <button class="accordion-trigger faq-trigger" aria-expanded="false">
+            <span class="ic"><svg class="icon" viewBox="0 0 24 24"><path d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.451.999-1.451 1.827v.75M12 16.5h.008M21.75 12a9.75 9.75 0 1 1-19.5 0 9.75 9.75 0 0 1 19.5 0Z"/></svg></span>
+            <span class="label">Can I bring my own custom agent runtime?</span>
+            <svg class="icon chev" viewBox="0 0 24 24"><path d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+          </button>
+          <div class="accordion-panel"><p>Yes — Echelon ships an open runtime spec, so existing agents can be wrapped and orchestrated without a rewrite.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger faq-trigger" aria-expanded="false">
+            <span class="ic"><svg class="icon" viewBox="0 0 24 24"><path d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.451.999-1.451 1.827v.75M12 16.5h.008M21.75 12a9.75 9.75 0 1 1-19.5 0 9.75 9.75 0 0 1 19.5 0Z"/></svg></span>
+            <span class="label">Is there a limit to how many agents I can build?</span>
+            <svg class="icon chev" viewBox="0 0 24 24"><path d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+          </button>
+          <div class="accordion-panel"><p>Starter caps active workflows at three; Scale and Enterprise are unlimited by design.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="Get started">
+    <div class="wrap">
+      <div class="cta-strip">
+        <p class="eyebrow" style="justify-content:center;">Get started</p>
+        <h2>Put your first workflow into production this week.</h2>
+        <p>No credit card required for Starter. Cancel any time.</p>
+        <a href="#pricing" class="btn btn-primary">Start free</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="#top" class="brand"><span class="mark">E</span>echelon</a>
+        <p style="margin-top:16px;">The execution layer for production-grade AI agent automation.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="#features">Platform</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#proof">Customers</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+    <div class="footer-word" aria-hidden="true">echelon</div>
+    <div class="footer-bottom">
+      <span>© 2026 Echelon Inc. All rights reserved.</span>
+      <span>Built for Phase 1: Next-Gen AI Platform Speed Run</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FAQ accordion reuses the same lightweight pattern -->
+<script>
+  document.addEventListener("DOMContentLoaded", ()=>{
+    document.querySelectorAll(".faq-trigger").forEach(btn=>{
+      btn.addEventListener("click", ()=>{
+        const item = btn.closest(".accordion-item");
+        const panel = item.querySelector(".accordion-panel");
+        const isOpen = item.classList.contains("is-open");
+        document.querySelectorAll(".faq-trigger").forEach(b=>{
+          const it = b.closest(".accordion-item");
+          it.classList.remove("is-open");
+          it.querySelector(".accordion-panel").style.height = "0px";
+          b.setAttribute("aria-expanded","false");
+        });
+        if(!isOpen){
+          item.classList.add("is-open");
+          panel.style.height = panel.scrollHeight + "px";
+          btn.setAttribute("aria-expanded","true");
+        }
+      });
+    });
+  });
+</script>
+<script src="app.js"></script>
+</body>
+</html>
